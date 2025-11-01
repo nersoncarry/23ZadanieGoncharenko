@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.Calculator" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">#4A90E2</item>
+        <item name="colorPrimaryVariant">#3A7BC8</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+
+    <style name="CalculatorButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">#333333</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:elevation">1dp</item>
+    </style>
+</resources>

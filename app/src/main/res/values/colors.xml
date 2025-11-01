@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="calculator_background">#F5F5F5</color>
+    <color name="display_background">#FFFFFF</color>
+    <color name="number_button">#FFFFFF</color>
+    <color name="operator_button">#E6F2FF</color>
+    <color name="equals_button">#4A90E2</color>
+    <color name="clear_button">#FF6666</color>
+    <color name="button_text_primary">#333333</color>
+    <color name="button_text_operator">#4A90E2</color>
+    <color name="button_text_equals">#FFFFFF</color>
+    <color name="display_text_primary">#333333</color>
+    <color name="display_text_secondary">#666666</color>
+    <color name="button_stroke">#E0E0E0</color>
+</resources>
